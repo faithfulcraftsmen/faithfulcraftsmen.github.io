@@ -1,11 +1,8 @@
 # Stop hook — logs session end event to .claude/logs/sessions.jsonl
 # Event: Stop
-#Requires -Version 7.0
-Set-StrictMode -Version Latest
-$ErrorActionPreference = 'Stop'
+# Configure: set $logDir to your repo's .claude/logs/ path
 
-# .claude/logs/ derived from this script's location (.claude/hooks/)
-$logDir = Join-Path (Split-Path $PSScriptRoot -Parent) 'logs'
+$logDir = "D:\git\faithfulcraftsmen\faithfulcraftsmen.github.io\.claude\logs"
 
 if (-not (Test-Path $logDir)) { New-Item -ItemType Directory -Path $logDir -Force | Out-Null }
 
