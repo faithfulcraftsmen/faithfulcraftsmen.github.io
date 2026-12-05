@@ -81,8 +81,8 @@ faithfulcraftsmen.github.io/
 2. Follow the HCS [scripting](https://platform.hybridsolutions.cloud/standards/scripting/) and
    [documentation](https://platform.hybridsolutions.cloud/standards/documentation/) standards
    (PowerShell 7 for scripts, Markdown for docs).
-3. Commit as `type(scope): description` and reference the ADO work item (`AB#<id>`).
-4. Open a PR linked to the work item.
+3. Commit as `type(scope): description` and reference the GitHub issue as `faithfulcraftsmen/faithfulcraftsmen.github.io#<number>`.
+4. Link the PR to that GitHub issue. Keep existing Boards links for historical traceability.
 
 ---
 
