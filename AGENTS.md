@@ -48,7 +48,7 @@ this file is the offline fallback.
 - No secrets, tokens, passwords, subscription/tenant/client IDs, or connection strings in any committed file.
 - All scripts: PowerShell 7+ — `#Requires -Version 7.0`, `Set-StrictMode -Version Latest`, `$ErrorActionPreference = 'Stop'`. Never PS 5.1, never Bash.
 - All documentation is Markdown only. No Word documents in any repo.
-- Commit format: `type(scope): short description` — types `feat`, `fix`, `docs`, `chore`, `refactor`, `test` — with an `AB#<id>` work-item reference.
+- Commit format: `type(scope): short description` — types `feat`, `fix`, `docs`, `chore`, `refactor`, `test` — with a GitHub issue reference (`owner/repo#number`).
 
 **Standards reference (public site — no auth required):**
 
@@ -84,15 +84,15 @@ Full contract: the [AI workspace standard](https://platform.hybridsolutions.clou
 | Fact | Value |
 |---|---|
 | Azure login | <kris@hybridsolutions.cloud> |
-| ADO org | <https://dev.azure.com/hybridcloudsolutions> |
-| ADO project | Faithful Craftsmen |
-| ADO area path | Platform Engineering\Onboarding |
+| Legacy Boards organization | <https://dev.azure.com/hybridcloudsolutions> |
+| Legacy Boards project | Faithful Craftsmen |
+| Legacy Boards area | Platform Engineering\Onboarding |
 | Key Vault | kv-hcs-vault-01 |
 | GitHub org | faithfulcraftsmen |
 | GitHub PAT secret in KV | hcs-platform-github-org-pat (loaded as `GITHUB_TOKEN`) |
 | ADO PAT secret in KV | hcs-platform-ado-platform-pat (loaded as `AZURE_DEVOPS_EXT_PAT`) |
 | Production domain | www.faithfulcraftsmen.com (GitHub Pages, custom domain) |
-| Work item format | `AB#<id>` in commits and PRs |
+| Work item format | GitHub Issues in `faithfulcraftsmen/faithfulcraftsmen.github.io`, referenced as `owner/repo#number` in commits and PRs |
 
 No subscription ID, tenant ID, or other secret value is recorded in this repo — this is
 a product repo, not the platform source-of-truth registry.
